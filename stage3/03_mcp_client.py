@@ -52,9 +52,8 @@ async def main():
         )
 
         questions = [
-            "工作区里有哪些文件？",
-            "team.csv 里有哪些人？",
-            "搜索所有文件里包含 '北京' 的行。",
+            "sss.txt 里有哪些人？",
+            "搜索所有文件里包含 '小严' 的行。",
         ]
         for q in questions:
             print(f"\n{'='*50}\n你：{q}")
