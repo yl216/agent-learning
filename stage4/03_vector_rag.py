@@ -40,7 +40,7 @@ def chunk_docs() -> list[dict]:
         text = p.read_text(encoding="utf-8")
         parts = re.split(r"\n(?=#{2,3} )", text)
         for part in parts:
-            part = part.strip()
+            part = part.strip() 
             if len(part) < 20:
                 continue
             title = part.split("\n")[0].lstrip("# ").strip()
